@@ -79,7 +79,7 @@ limitations under the License.
     #include "odin_ros_driver/SetSlamMode.h"
     #include "odin_ros_driver/SetRelocMap.h"
 #endif
-#define ros_driver_version "0.14.5"
+#define ros_driver_version "0.14.6"
 #define required_firmware_version_major 0
 #define required_firmware_version_minor 13
 #define required_firmware_version_patch 0

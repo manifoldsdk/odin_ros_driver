@@ -1,3 +1,7 @@
+0.14.6 20261124
+1.Refresh SDK archives with device SN in device callback
+2.Fixed the crash issue when toggling the flow module repeatedly
+
 0.14.5 20261113
 1. add ae_max_exposure_time in control_command.yaml (AE upper exposure limit, ms)
 2. add /odin1/set_ae_max_exposure service for ROS1 and ROS2
